@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>House Price Prediction</title>
+
+  <!-- CHART JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <!-- BACKGROUND -->
+
+  <div class="bg one"></div>
+  <div class="bg two"></div>
+
+  <!-- MAIN DASHBOARD -->
+
+  <div class="dashboard">
+
+    <!-- HEADER -->
+
+    <div class="header">
+
+      <h1>
+        <i class="fa-solid fa-house"></i>
+        House Price Prediction
+      </h1>
+
+      <p>
+        Linear Regression Based
+        House Price Estimation
+      </p>
+
+    </div>
+
+    <!-- STATS -->
+
+    <div class="stats">
+
+      <div class="card">
+
+        <h2>Total Houses</h2>
+
+        <span>1500</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>Average Price</h2>
+
+        <span>$450K</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>Accuracy</h2>
+
+        <span>92%</span>
+
+      </div>
+
+      <div class="card">
+
+        <h2>Predictions</h2>
+
+        <span>1200+</span>
+
+      </div>
+
+    </div>
+
+    <!-- PREDICTION SECTION -->
+
+    <div class="prediction-box">
+
+      <h2>Predict House Price</h2>
+
+      <div class="inputs">
+
+        <input
+        type="number"
+        id="sqft"
+        placeholder="Square Footage">
+
+        <input
+        type="number"
+        id="bedrooms"
+        placeholder="Bedrooms">
+
+        <input
+        type="number"
+        id="bathrooms"
+        placeholder="Bathrooms">
+
+      </div>
+
+      <button id="predictBtn">
+
+        Predict Price
+
+      </button>
+
+      <div id="result">
+
+        Estimated Price Will Appear Here
+
+      </div>
+
+    </div>
+
+    <!-- CHARTS -->
+
+    <div class="charts">
+
+      <!-- PRICE TREND -->
+
+      <div class="chart-box">
+
+        <h2>House Price Trends</h2>
+
+        <canvas id="priceChart"></canvas>
+
+      </div>
+
+      <!-- BEDROOM ANALYSIS -->
+
+      <div class="chart-box">
+
+        <h2>Bedrooms vs Price</h2>
+
+        <canvas id="bedroomChart"></canvas>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>
